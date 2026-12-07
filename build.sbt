@@ -90,8 +90,8 @@ def allDependencies(scalaVersion: String) = {
     "org.typelevel"         %% "cats-core"     % "2.13.0",
     "org.typelevel"         %% "cats-free"     % "2.13.0",
     "org.scalatest"         %% "scalatest"     % "3.2.19" % "test",
-    "io.github.argonaut-io" %% "argonaut"      % "6.3.13" % "test",
-    "io.github.argonaut-io" %% "argonaut-cats" % "6.3.13" % "test"
+    "io.github.argonaut-io" %% "argonaut"      % "6.3.14" % "test",
+    "io.github.argonaut-io" %% "argonaut-cats" % "6.3.14" % "test"
   )
 
   if (util.isScala3(scalaVersion))
